@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Bluetooth Headphones",
+    "slug": "wireless-bluetooth-headphones",
+    "description": "Premium noise-canceling headphones with 30-hour battery life.",
+    "price": 89.99,
+    "category": "Electronics",
+    "inventory": 45,
+    "lastUpdated": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Smart Watch Series 5",
+    "slug": "smart-watch-series-5",
+    "description": "Advanced fitness tracking with heart rate monitor and GPS.",
+    "price": 299.99,
+    "category": "Electronics",
+    "inventory": 23,
+    "lastUpdated": "2024-01-15T11:45:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Ergonomic Office Chair",
+    "slug": "ergonomic-office-chair",
+    "description": "Lumbar support and breathable mesh for all-day comfort.",
+    "price": 249.99,
+    "category": "Furniture",
+    "inventory": 12,
+    "lastUpdated": "2024-01-15T09:20:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "4K Ultra HD Webcam",
+    "slug": "4k-ultra-hd-webcam",
+    "description": "Crystal clear video calls with auto-focus.",
+    "price": 79.99,
+    "category": "Electronics",
+    "inventory": 67,
+    "lastUpdated": "2024-01-15T14:15:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "Mechanical Gaming Keyboard",
+    "slug": "mechanical-gaming-keyboard",
+    "description": "RGB backlit with tactile switches.",
+    "price": 129.99,
+    "category": "Electronics",
+    "inventory": 8,
+    "lastUpdated": "2024-01-15T16:00:00.000Z"
+  }
+]
